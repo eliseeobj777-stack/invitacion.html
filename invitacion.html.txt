@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Invitación Cumpleaños 🎉</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #ffecd2, #fcb69f);
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+    .card {
+      background: white;
+      max-width: 500px;
+      width: 90%;
+      padding: 2rem;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+      text-align: center;
+    }
+    h1 {
+      color: #ff6b6b;
+      font-size: 2rem;
+      margin-bottom: 0.5rem;
+    }
+    p {
+      color: #444;
+      font-size: 1rem;
+      margin: 0.5rem 0;
+    }
+    .details {
+      margin: 1.5rem 0;
+      text-align: left;
+    }
+    .details p {
+      margin: 0.3rem 0;
+    }
+    .btn {
+      display: inline-block;
+      margin: 0.5rem;
+      padding: 0.8rem 1.5rem;
+      font-size: 1rem;
+      border-radius: 30px;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      color: white;
+      transition: 0.3s;
+    }
+    .btn-location {
+      background: #4dabf7;
+    }
+    .btn-location:hover {
+      background: #1c7ed6;
+    }
+    .btn-confirm {
+      background: #51cf66;
+    }
+    .btn-confirm:hover {
+      background: #2b8a3e;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>🎂 ¡Estás invitado!</h1>
+    <p>Acompáñanos a celebrar un cumpleaños muy especial</p>
+    
+    <div class="details">
+      <p><strong>📅 Fecha:</strong> 15 de Septiembre 2025</p>
+      <p><strong>⏰ Hora:</strong> 20:00 hs</p>
+      <p><strong>📍 Lugar:</strong> Salón Los Pinos</p>
+      <p><strong>👗 Dress code:</strong> Casual elegante</p>
+    </div>
+    
+    <a href="https://maps.google.com/?q=salon+los+pinos" target="_blank" class="btn btn-location">📍 Ver ubicación</a>
+    <a href="https://forms.gle/xxxxxxx" target="_blank" class="btn btn-confirm">✅ Confirmar asistencia</a>
+  </div>
+</body>
+</html>
